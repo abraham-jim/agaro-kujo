@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="560" viewBox="0 0 480 560" role="img" aria-labelledby="title">
+  <title id="title">CEO portrait placeholder</title>
+  <rect width="480" height="560" fill="#ede8df"/>
+  <rect x="0" y="0" width="480" height="200" fill="#1a2332" opacity="0.92"/>
+  <circle cx="240" cy="200" r="88" fill="#d4cfc6"/>
+  <ellipse cx="240" cy="430" rx="140" ry="160" fill="#d4cfc6"/>
+  <text x="240" y="520" text-anchor="middle" fill="#6b6e75" font-family="Montserrat, sans-serif" font-size="14" font-weight="500">Replace with CEO photo</text>
+</svg>
